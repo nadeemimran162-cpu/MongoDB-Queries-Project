@@ -44,6 +44,7 @@ input {
   border: 1px solid #cbd5e1;
   border-radius: 7px;
   font-size: 15px;
+  max-width: 100%;
 }
 
 select {
@@ -85,6 +86,8 @@ button:hover {
   background: white;
   padding: 20px;
   border-radius: 12px;
+  min-width: 0;
+  overflow-wrap: break-word;
 
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 
@@ -107,22 +110,47 @@ button:hover {
 }
 
 
+/* Tablet */
+
+@media (max-width: 992px) {
+
+  .results {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+
 /* Mobile */
 
 @media (max-width: 700px) {
 
+  .app {
+    padding: 24px 14px;
+  }
+
+  .controls {
+    padding: 18px 14px;
+  }
+
   .results {
     grid-template-columns: 1fr;
+    margin: 24px auto;
   }
 
   .app h1 {
     font-size: 30px;
   }
 
+  .description {
+    font-size: 16px;
+  }
+
   select,
   input,
   button {
     width: 100%;
+    min-width: 0;
   }
 
 }

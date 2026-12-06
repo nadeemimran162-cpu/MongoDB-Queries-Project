@@ -3,15 +3,17 @@ const cors = require('cors')
 const mongoose = require('mongoose')
 
 const app = express()
-const PORT = 8000
+const PORT = process.env.PORT || 8000
 
 app.use(cors())
 app.use(express.json())
 
 // MongoDB Connection
-mongoose.connect('mongodb://localhost:27017/Queries')
+const MONGO_URI = process.env.MONGO_URI || 'mongodb://localhost:27017/Queries'
+
+mongoose.connect(MONGO_URI)
   .then(async () => {
-    console.log('MongoDb Connected')
+    console.log('MongoDB Connected')
 
     await insertUsers()
 
@@ -240,17 +242,19 @@ app.get('/users', async (req, res) => {
     // Search
     else if (query === 'search') {
 
+      const searchRegex = search ? String(search) : ''
+
       users = await USER.find({
         $or: [
           {
             name: {
-              $regex: search,
+              $regex: searchRegex,
               $options: 'i'
             }
           },
           {
             email: {
-              $regex: search,
+              $regex: searchRegex,
               $options: 'i'
             }
           }
