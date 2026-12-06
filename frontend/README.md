@@ -1,16 +1,24 @@
-# React + Vite
+# MongoPulse Pro - Enterprise CRUD & Query Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> **Repository Name:** `MongoDB-Queries-Project`
 
-Currently, two official plugins are available:
+MongoPulse Pro is a full-stack web application built for MongoDB collection management, real-time analytics visualizer, demographical tracking, dynamic filtering, and data pagination.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📊 App Overview & Features
+- **Analytics & Visualizations:** Real-time visual metrics for user demographics including age distribution bar charts and ratio breakdowns.
+- **Demographic Insights:** Dynamic status tracking for Total Users, Adults (18+), and Minors (<18).
+- **Custom System Interface:** System status indicators and custom theme toggle options.
+- **Enterprise Operations:** Fast CRUD management, search/filter operations, and data export capability.
 
-## React Compiler
+## 🛠️ Tech Stack
+- **Frontend:** React, Recharts, Custom CSS
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB
+- **Version Control:** Git, GitHub
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ⚙️ Setup & Installation
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 1. Clone the Repository
+```bash
+git clone [https://github.com/nadeemimran162-cpu/MongoDB-Queries-Project.git](https://github.com/nadeemimran162-cpu/MongoDB-Queries-Project.git)
+cd "MongoDB Queries Project"
