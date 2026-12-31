@@ -75,6 +75,13 @@ const App = () => {
   // Validation Error States
   const [errors, setErrors] = useState({})
 
+  // Sync theme state with <html> for browser color-scheme hints
+  useEffect(() => {
+    const root = document.documentElement
+    root.dataset.theme = darkMode ? 'dark' : 'light'
+    root.style.colorScheme = darkMode ? 'dark' : 'light'
+  }, [darkMode])
+
   // =========================
   // FORM VALIDATION LOGIC
   // =========================
